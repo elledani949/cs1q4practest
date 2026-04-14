@@ -1,0 +1,72 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyM3+FnmIeNT/WTmBhk+urta",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/elledani949/cs1q4practest/blob/main/cs1q4practest\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "from google.colab import output\n",
+        "\n",
+        "# Simple Number Evaluation Program\n",
+        "\n",
+        "# Get the count of numbers the user wants to enter\n",
+        "nums_input = input(\"How many numbers would you like to enter? \")\n",
+        "output.clear()\n",
+        "\n",
+        "try:\n",
+        "    count_of_numbers = int(nums_input)\n",
+        "except ValueError:\n",
+        "    print(\"Invalid input for number of entries. Please enter an integer.\")\n",
+        "    # Set to 0 to prevent further errors if input is invalid\n",
+        "    count_of_numbers = 0\n",
+        "\n",
+        "for i in range(count_of_numbers):\n",
+        "    # Get each number inside the loop\n",
+        "    num1_str = input(f\"Enter number {i + 1}: \")\n",
+        "    output.clear()\n",
+        "\n",
+        "    try:\n",
+        "        num1 = int(num1_str)\n",
+        "        # Evaluate if the number is even or odd\n",
+        "        if num1 % 2 == 0:\n",
+        "            print(num1, \"is an even number\")\n",
+        "        else:\n",
+        "            print(num1, \"is an odd number\")\n",
+        "    except ValueError:\n",
+        "        print(f\"Invalid input '{num1_str}' for number {i + 1}. Please enter an integer.\")\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "hkCZSly8YJ53"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
